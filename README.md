@@ -61,7 +61,10 @@ A clean and responsive user profiles application built with React. This applicat
 
 ## Deployment
 
-This application is configured for deployment on Vercel. Follow these steps to deploy:
+This application is deployed on Vercel and can be accessed at:
+[![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://user-profiles-basic-three.vercel.app/)
+
+🔗 **Live Demo:** https://user-profiles-basic-three.vercel.app/
 
 ### Deploying to Vercel
 
